@@ -225,6 +225,23 @@
     .site-footer { max-width: 1100px; margin: 0 auto; padding: 1rem 1rem 3rem; text-align: center; }
     .site-footer .sig { margin: 0 auto 0.5rem; font-family: var(--font-mono); font-size: 0.9rem; letter-spacing: 0.08em; }
     .site-footer .top-link { font-family: var(--font-mono); font-size: 0.85rem; text-underline-offset: 0.25em; }
+    .contact-form { display: grid; gap: 0.75rem; max-width: 600px; }
+    .contact-form label { font-family: var(--font-mono); color: var(--accent-2); }
+    .contact-form input, .contact-form textarea {
+      width: 100%; padding: 0.75rem 1rem;
+      color: var(--text); font: inherit;
+      background: var(--bg-card-2); border: 1px solid var(--line); border-radius: 8px;
+    }
+    .contact-form input:focus, .contact-form textarea:focus {
+      outline: 2px solid var(--accent); outline-offset: 2px;
+    }
+    .contact-form textarea { resize: vertical; }
+    .contact-form button {
+      justify-self: start; margin-top: 0.5rem; padding: 0.7rem 1.1rem;
+      color: var(--bg); font: 600 1rem var(--font-body);
+      background: var(--accent); border: 0; border-radius: 999px; cursor: pointer;
+    }
+    .contact-form button:hover { background: var(--accent-2); }
 
     /* ===== 8. Анимация появления (только если есть JS) ===== */
     .js .frame { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease-out, transform 0.6s ease-out, border-color 0.3s; }
@@ -250,6 +267,7 @@
           <li><a href="#plans"><span>04</span> <span class="t" style="color:inherit">Планы</span></a></li>
           <li><a href="#skills"><span>05</span> <span class="t" style="color:inherit">Навыки</span></a></li>
           <li><a href="#achievements"><span>06</span> <span class="t" style="color:inherit">Достижения</span></a></li>
+          <li><a href="#contact"><span>07</span> <span class="t" style="color:inherit">Контакты</span></a></li>
         </ul>
       </nav>
     </div>
@@ -259,7 +277,7 @@
 
     <!-- ===== Кадр 01: титульный экран ===== -->
     <section class="frame hero" id="about" aria-labelledby="h-about">
-      <p class="frame-no" aria-hidden="true"><b>Кадр 01 / 06</b><i>epoch 01</i></p>
+      <p class="frame-no" aria-hidden="true"><b>Кадр 01 / 07</b><i>epoch 01</i></p>
       <div class="hero-grid">
         <div>
           <span class="label">&gt; whoami</span>
@@ -285,7 +303,7 @@
 
     <!-- ===== Кадр 02: понимание программы ===== -->
     <section class="frame" id="program" aria-labelledby="h-program">
-      <p class="frame-no" aria-hidden="true"><b>Кадр 02 / 06</b><i>epoch 02</i></p>
+      <p class="frame-no" aria-hidden="true"><b>Кадр 02 / 07</b><i>epoch 02</i></p>
       <span class="label" aria-hidden="true">02 //</span>
       <h2 id="h-program">Как я понимаю образовательную программу</h2>
       <p class="lead">Для меня программа «Прикладной искусственный интеллект и наука о данных» — это прежде всего про создание систем, которые учатся на данных и помогают принимать решения. Если совсем просто: мы учимся не просто программировать, а делать так, чтобы программа сама находила закономерности, предсказывала результат и адаптировалась под задачу.</p>
@@ -294,7 +312,7 @@
 
     <!-- ===== Кадр 03: почему выбрала ===== -->
     <section class="frame" id="why" aria-labelledby="h-why">
-      <p class="frame-no" aria-hidden="true"><b>Кадр 03 / 06</b><i>epoch 03</i></p>
+      <p class="frame-no" aria-hidden="true"><b>Кадр 03 / 07</b><i>epoch 03</i></p>
       <span class="label" aria-hidden="true">03 //</span>
       <h2 id="h-why">Почему я выбрала эту программу</h2>
       <p>Мой интерес к искусственному интеллекту начался до университета. В 2024 году я была на <strong>профильной смене по искусственному интеллекту в региональном центре «Вега»</strong> (структурное подразделение Самарского регионального центра для одарённых детей). Там я немного узнала об ИИ — что это такое, чем занимаются люди в этой сфере.</p>
@@ -303,7 +321,7 @@
 
     <!-- ===== Кадр 04: планы ===== -->
     <section class="frame" id="plans" aria-labelledby="h-plans">
-      <p class="frame-no" aria-hidden="true"><b>Кадр 04 / 06</b><i>epoch 04</i></p>
+      <p class="frame-no" aria-hidden="true"><b>Кадр 04 / 07</b><i>epoch 04</i></p>
       <span class="label" aria-hidden="true">04 //</span>
       <h2 id="h-plans">Мои профессиональные планы</h2>
       <p class="big">Пока мне сложно назвать конкретную должность или сферу — я только в начале пути и ещё не всё попробовала. В ближайшие годы моя цель — разобраться в основах машинного обучения и научиться делать проекты не только в рамках учёбы.</p>
@@ -311,7 +329,7 @@
 
     <!-- ===== Кадр 05: интересы и навыки ===== -->
     <section class="frame" id="skills" aria-labelledby="h-skills">
-      <p class="frame-no" aria-hidden="true"><b>Кадр 05 / 06</b><i>epoch 05</i></p>
+      <p class="frame-no" aria-hidden="true"><b>Кадр 05 / 07</b><i>epoch 05</i></p>
       <span class="label" aria-hidden="true">05 //</span>
       <h2 id="h-skills">Мои интересы и навыки в сфере IT</h2>
       <p>Мой опыт в IT пока небольшой.</p>
@@ -340,7 +358,7 @@
 
     <!-- ===== Кадр 06: достижения ===== -->
     <section class="frame" id="achievements" aria-labelledby="h-ach">
-      <p class="frame-no" aria-hidden="true"><b>Кадр 06 / 06</b><i>epoch 06</i></p>
+      <p class="frame-no" aria-hidden="true"><b>Кадр 06 / 07</b><i>epoch 06</i></p>
       <span class="label" aria-hidden="true">06 //</span>
       <h2 id="h-ach">Индивидуальные достижения и участие в профильных мероприятиях</h2>
       <div class="award">
@@ -349,6 +367,25 @@
       </div>
       <p>У меня есть одно профильное достижение — участие в профильной смене по искусственному интеллекту в региональном центре «Вега» (г.&nbsp;Самара, 2024 год). Это то, что положило начало моему интересу к этой сфере, хотя тогда я почти ничему не научилась в практическом плане — просто узнала немного об ИИ.</p>
       <p>Других достижений в сфере ИТ у меня пока нет. Я только начинаю свой путь в этом направлении.</p>
+    </section>
+
+    <!-- ===== Кадр 07: обратная связь ===== -->
+    <section class="frame" id="contact" aria-labelledby="h-contact">
+      <p class="frame-no" aria-hidden="true"><b>Кадр 07 / 07</b><i>epoch 07</i></p>
+      <span class="label" aria-hidden="true">07 //</span>
+      <h2 id="h-contact">Связаться со мной</h2>
+      <form class="contact-form" id="contact-form" action="https://formspree.io/f/xdegqbvp" method="POST">
+        <label for="contact-name">Имя</label>
+        <input id="contact-name" name="name" type="text" autocomplete="name" required>
+
+        <label for="contact-email">Email</label>
+        <input id="contact-email" name="email" type="email" autocomplete="email" required>
+
+        <label for="contact-message">Сообщение</label>
+        <textarea id="contact-message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Отправить сообщение</button>
+      </form>
     </section>
 
   </main>
@@ -391,6 +428,16 @@
         });
       }, { rootMargin: '-35% 0px -60% 0px' });
       document.querySelectorAll('main section[id]').forEach(function (s) { nav.observe(s); });
+    })();
+
+    // Проверка email перед отправкой формы.
+    (function () {
+      var email = document.getElementById('contact-email');
+      email.addEventListener('input', function () {
+        email.setCustomValidity(email.value && email.value.indexOf('@') === -1
+          ? 'Укажите email, содержащий символ @.'
+          : '');
+      });
     })();
   </script>
 </body>
