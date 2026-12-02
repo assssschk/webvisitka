@@ -216,10 +216,54 @@
       transition: background-color 0.2s, color 0.2s;
     }
     .project-link:hover { color: var(--bg); background: var(--accent); }
+    .project-showcase {
+      display: grid; gap: 1.25rem; align-items: center; margin: 1.5rem 0;
+      padding: 1.25rem; background: var(--bg-card-2);
+      border: 1px solid var(--line); border-radius: 12px;
+    }
+    .project-showcase .label { margin-bottom: 0.5rem; }
+    .project-showcase p { margin-bottom: 0.5rem; }
+    .project-showcase .project-link { margin-top: 0.5rem; }
+    .filmstrip {
+      position: relative; min-width: 0; padding: 1.25rem 0.75rem;
+      overflow: hidden; background: var(--bg);
+      border: 1px solid var(--line); border-radius: 8px;
+    }
+    .filmstrip::before, .filmstrip::after {
+      position: absolute; z-index: 1; left: 0; right: 0; height: 10px;
+      content: ""; pointer-events: none;
+      background: radial-gradient(ellipse, var(--bg) 0 3px, transparent 3.5px) 0 0 / 24px 10px repeat-x;
+    }
+    .filmstrip::before { top: 0; }
+    .filmstrip::after { bottom: 0; }
+    .filmstrip-track { display: flex; width: max-content; animation: filmstrip-scroll 24s linear infinite; }
+    .filmstrip-group { display: flex; flex: none; gap: 0.75rem; padding-right: 0.75rem; }
+    .filmstrip img {
+      display: block; width: clamp(220px, 32vw, 320px); aspect-ratio: 16 / 9;
+      object-fit: cover; border: 1px solid var(--line); border-radius: 4px;
+    }
+    @keyframes filmstrip-scroll { to { transform: translateX(-50%); } }
+    @media (min-width: 800px) {
+      .project-showcase { grid-template-columns: minmax(180px, 0.7fr) minmax(0, 1.3fr); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .filmstrip { overflow-x: auto; }
+      .filmstrip-track { animation: none; }
+    }
 
-    .award { margin: 0 0 1.5rem; padding: 1.5rem; background: var(--bg-card-2); border: 1px solid rgba(246, 224, 182, 0.5); border-radius: 12px; }
+    .award {
+      display: grid; gap: 1rem; margin: 0 0 1.5rem; padding: 1.5rem;
+      background: var(--bg-card-2); border: 1px solid rgba(246, 224, 182, 0.5); border-radius: 12px;
+    }
     .award .meta { font-family: var(--font-mono); font-size: 0.85rem; letter-spacing: 0.08em; color: var(--accent); }
     .award p { margin: 0.5rem 0 0; font-family: var(--font-head); font-weight: 600; font-size: clamp(1.1rem, 2.6vw, 1.5rem); line-height: 1.35; }
+    .award-image {
+      width: 100%; max-width: 220px; height: auto; justify-self: center;
+      padding: 0.5rem; background: #fff; border-radius: 8px;
+    }
+    @media (min-width: 600px) {
+      .award { grid-template-columns: minmax(0, 1fr) minmax(140px, 220px); align-items: center; gap: 1.5rem; }
+    }
 
     /* ===== 7. Подвал ===== */
     .site-footer {
@@ -352,9 +396,6 @@
             <li>На лабораторных по информатике делала лендинг на HTML и CSS (проект <a href="https://assssschkk.github.io/test_site/" target="_blank" rel="noopener noreferrer">«24 кадра»</a> — подбор фильмов по настроению), работала с Git.</li>
             <li>Сейчас участвую в разработке учебного проекта «ТунХрум» — веб-приложение для учёта продуктов и подбора рецептов. Проект пока в разработке.</li>
           </ul>
-          <a class="project-link" href="https://assssschkk.github.io/test_site/" target="_blank" rel="noopener noreferrer">
-            Открыть сайт «24 кадра» <span aria-hidden="true">↗</span>
-          </a>
         </div>
         <div class="card">
           <h3>Что мне интересно и чему хочу научиться</h3>
@@ -362,6 +403,29 @@
             <li>Машинное обучение — как работают модели, как их обучать.</li>
             <li>Анализ данных — потому что без этого ИИ не построишь.</li>
           </ul>
+        </div>
+      </div>
+      <div class="project-showcase">
+        <div>
+          <span class="label">Проект «24 кадра»</span>
+          <p>Подбор фильмов по настроению — мой проект на HTML и CSS.</p>
+          <a class="project-link" href="https://assssschkk.github.io/test_site/" target="_blank" rel="noopener noreferrer">
+            Открыть сайт <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <div class="filmstrip" role="img" aria-label="Скриншоты сайта проекта «24 кадра»">
+          <div class="filmstrip-track">
+            <div class="filmstrip-group">
+              <img src="24.1.png" alt="Главная страница сайта «24 кадра»">
+              <img src="24.2.png" alt="Описание сервиса подбора фильмов «24 кадра»">
+              <img src="24.3.png" alt="Форма заявки на сайте «24 кадра»">
+            </div>
+            <div class="filmstrip-group" aria-hidden="true">
+              <img src="24.1.png" alt="">
+              <img src="24.2.png" alt="">
+              <img src="24.3.png" alt="">
+            </div>
+          </div>
         </div>
       </div>
       <p>Я понимаю, что моих текущих навыков недостаточно, чтобы называть себя уверенным разработчиком. Но у меня есть интерес и желание разбираться.</p>
@@ -373,8 +437,11 @@
       <span class="label" aria-hidden="true">06 //</span>
       <h2 id="h-ach">Индивидуальные достижения и участие в профильных мероприятиях</h2>
       <div class="award">
-        <span class="meta">2024 · Самара</span>
-        <p>Профильная смена по искусственному интеллекту, региональный центр «Вега»</p>
+        <div>
+          <span class="meta">2024 · Самара</span>
+          <p>Профильная смена по искусственному интеллекту, региональный центр «Вега»</p>
+        </div>
+        <img class="award-image" src="bez_fona_vega.png" alt="Логотип регионального центра «Вега»">
       </div>
       <p>У меня есть одно профильное достижение — участие в профильной смене по искусственному интеллекту в региональном центре «Вега» (г.&nbsp;Самара, 2024 год). Это то, что положило начало моему интересу к этой сфере, хотя тогда я почти ничему не научилась в практическом плане — просто узнала немного об ИИ.</p>
       <p>Других достижений в сфере ИТ у меня пока нет. Я только начинаю свой путь в этом направлении.</p>
